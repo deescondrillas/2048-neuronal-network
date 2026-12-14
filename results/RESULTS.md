@@ -1,4 +1,4 @@
-# Resultados
+# Resultados (Spanish)
 
 ## Entrenamiento final (256 neuronas, 100 000 juegos, 7.9 h)
 Evaluación de `results/weights.npz` en 100 juegos con semilla fija:
