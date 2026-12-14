@@ -137,8 +137,8 @@ python ui/server.py
 
 ## Training
 ```
-python train.py --games 100000            # Reiniciar
-python train.py --games 10000 --resume    # Continuar
+python train.py --games 100000            # Reset
+python train.py --games 10000 --resume    # Continue
 ```
 
 ---
