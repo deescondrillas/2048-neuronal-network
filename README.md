@@ -127,7 +127,7 @@ block-beta
 
 ---
 
-## Requisitos & ejecución
+## Requirements & execution
 ```
 pip install numpy websockets
 python ui/server.py
@@ -135,7 +135,7 @@ python ui/server.py
 
 ---
 
-## Entrenamiento
+## Training
 ```
 python train.py --games 100000            # Reiniciar
 python train.py --games 10000 --resume    # Continuar
@@ -147,7 +147,7 @@ python train.py --games 10000 --resume    # Continuar
 
 ---
 
-## Estructura
+## Structure
 ```
 📂 2048-Neuronal-Network
 ├─ README.md
